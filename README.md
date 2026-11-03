@@ -4,107 +4,94 @@
 
 # 程序员の日本语
 
-**Chinese Programmer's Japanese Book**
+**一本写给中文程序员的「去日本」日语自学电子书**
 
 [![GitHub stars](https://img.shields.io/github/stars/clawgeek/japanese_study_for_programmer?style=flat&logo=github)](https://github.com/clawgeek/japanese_study_for_programmer/stargazers)
 [![GitHub last commit](https://img.shields.io/github/last-commit/clawgeek/japanese_study_for_programmer?style=flat)](https://github.com/clawgeek/japanese_study_for_programmer/commits/master)
 [![GitHub repo size](https://img.shields.io/github/repo-size/clawgeek/japanese_study_for_programmer?style=flat)](https://github.com/clawgeek/japanese_study_for_programmer)
 
-看懂式样书 · 写好日报 · 开好碰头会 —— 渡人渡己
+📘 考试 · 💼 工作求职面试 · 🎓 求学 · 🏠 生活 —— 围绕四大主线，附真实素材与打卡路线
 
-[GitHub 主页](https://github.com/clawgeek/japanese_study_for_programmer) · [学习路线图](docs/roadmap.md) · [IT 日语术语表](docs/it-japanese-glossary.md)
+[开始阅读 · 前言](docs/book/00-preface.md)
 
 </div>
 
 ---
 
-## 序言（金石篇）
+## 这本书是什么
 
-分享自己一年多自学日语、并找到对日软件开发工作的学习过程。日本程序员不歧视年龄，身边很多前辈 40 多岁也在做，日本有很多「银发族」；而且日本考研也比国内容易很多，没有国内那么大的考研难度，也听说没有特别多的学历鄙视链，重在能力与学术科研之心。
+一套面向**想去日本工作 / 求学 / 生活**的中文程序员日语自学资料集，整理成「电子书式」仓库：每一章都挂接了仓库里的**真实素材**（式样书、简历模板、邮件范本、研究生考试资料……），不是空讲，而是能直接拿来用。
 
-希望和小伙伴们每天一起打卡，让更多准程序员、未来想去日本工作 / 旅游 / 深造的朋友，获得一份清晰的梳理与总结。渡人渡己。金石篇取自「锲而不舍，金石可镂」——只要坚持为自己而学，自强之人从来都不是池中之物！
-
----
-
-## 目录
-
-| 索引 | 概述 |
-| --- | --- |
-| 序言 | 写在最前 |
-| [step1](#step1-先能干活pg-阶段) | 先从能工作干活开始：看懂日语开发式样书、写日报 → PG 阶段（实习 / 小工） |
-| [step2](#step2-能沟通-se--pm-阶段) | 对日商务礼仪（自谦语、敬语）、客户回访、独立描述项目、组织开发碰头会 → SE / PM |
-| [step3](#step3-能发展赴日--深造) | 去日本工作 / 深造（N2 应试、大学院 IT 软件专业考试科目） |
-
-> 完整分阶段路线与打卡节点见 👉 [docs/roadmap.md](docs/roadmap.md)
+> 金石篇：分享自己一年多自学日语、并找到对日软件开发工作的过程。日本程序员不歧视年龄，日本考研也比国内容易很多。希望和小伙伴每天一起打卡，渡人渡己。
 
 ---
 
-## 仓库内容地图
+## 📚 目录（四大主线）
 
-| 目录 / 文件 | 内容 | 适合阶段 |
+### [第 0 章 · 前言](docs/book/00-preface.md)
+本书定位 · 金石篇 · 四大主线导览 · 如何使用本书
+
+### [第 1 章 · 日语考试](docs/book/01-exam.md) 📘
+选对考试（JLPT / J.TEST / NAT）、搞懂合格线、定备考节奏。含 **2026-11-04 核验的官方数据**（等级能力、合格判定、分数对照表）与学习分诊自测。
+
+### [第 2 章 · 工作求职面试](docs/book/02-job.md) 💼
+日文简历（職務経歴書）· 面试高频问答模板 · 商务邮件与敬语 · IT 日语术语速查 · VBA 职场技能 · 面试前 Checklist。
+
+### [第 3 章 · 赴日求学](docs/book/03-study.md) 🎓
+研究生考试（东大等）· 研究计划书（研究計画書）结构模板 · 专业课准备 · 求学材料清单。
+
+### [第 4 章 · 日本生活](docs/book/04-life.md) 🏠
+五十音图与发音 · 近义词辨析 · 日常场面话 · 程序员日语学习笔记 · 生活日语小抄。
+
+### [第 5 章 · 路线图与打卡（附录）](docs/book/05-roadmap.md)
+三阶段总览（PG→SE/PM→N2/大学院）· Step1–3 周计划 · 周计划模板 · 打卡记录建议。
+
+---
+
+## 🗂️ 素材库（章节背后的真实文件）
+
+> 各章通过上面的链接引用以下原始素材；它们按「考试 / 工作 / 求学 / 生活」在章节中重新编排。
+
+| 素材 | 归类主线 | 内容 |
 | --- | --- | --- |
-| [`docs/roadmap.md`](docs/roadmap.md) | **三阶段学习路线图**（目标 / 资源 / 打卡） | 全部 |
-| [`docs/it-japanese-glossary.md`](docs/it-japanese-glossary.md) | **双语 IT 日语术语表**（10 大类，可检索） | Step1–2 |
-| [`五十音图.jpg`](五十音图.jpg) | 平假名 / 片假名 / 罗马字对照表 | Step1 |
-| [`IT干活用背诵/`](IT干活用背诵) | IT 日文式样书例句、开发常用词汇、平假名测试 | Step1 |
-| [`式样书/`](式样书) | 真实式样书样本（含**带翻译版本**、ER 図、入力项目） | Step1 |
-| [`场面话_敬语_自谦语/`](场面话_敬语_自谦语) | 敬语 / 自谦语整理材料 | Step2 |
-| [`各类Email邮件/`](各类Email邮件) | 问候邮件等商务邮件模板 | Step2 |
-| [`Excel/`](Excel) | VBA 学习范本、帳票入力表 | Step1–2 |
-| [`日本社员必修课——VBA办公自动化/`](日本社员必修课——VBA办公自动化) | 日本职场 VBA 自动化 | Step1–2 |
-| [`我的简历模板/`](我的简历模板) | 日式中文简历、職務経歴書（日文简历） | Step3 |
-| [`日本研究生考试/`](日本研究生考试) | 东大等大学院入试概要 | Step3 |
-| [`日语也有近义词/`](日语也有近义词) | 日语近义词辨析 | Step3 |
-| [`日语学习之基于IDEA玩遍JAVA.docx`](日语学习之基于IDEA玩遍JAVA.docx) | 用 IDEA 学 Java 的日语学习笔记 | Step1 |
+| [`五十音图.jpg`](五十音图.jpg) | 生活 | 平假名 / 片假名 / 罗马字对照 |
+| [`IT干活用背诵/`](IT干活用背诵) | 工作 | IT 日文式样书例句、开发常用词汇 |
+| [`式样书/`](式样书) | 工作 | 真实式样书样本（含带翻译版本、ER 図、入力项目） |
+| [`场面话_敬语_自谦语/`](场面话_敬语_自谦语) | 工作 / 生活 | 敬语、自谦语整理 |
+| [`各类Email邮件/`](各类Email邮件) | 工作 | 问候邮件等商务邮件模板 |
+| [`我的简历模板/`](我的简历模板) | 工作 / 求学 | 日文職務経歴書、中文简历 |
+| [`日本研究生考试/`](日本研究生考试) | 求学 | 东大等大学院入试概要 |
+| [`日本社员必修课——VBA办公自动化/`](日本社员必修课——VBA办公自动化) | 工作 | 日本职场 VBA 自动化 |
+| [`Excel/`](Excel) | 工作 | VBA 学习范本、帳票入力表 |
+| [`日语也有近义词/`](日语也有近义词) | 生活 / 求学 | 日语近义词辨析 |
+| [`日语学习之基于IDEA玩遍JAVA.docx`](日语学习之基于IDEA玩遍JAVA.docx) | 生活 | 用 IDEA 学 Java 的日语笔记 |
+| [`docs/it-japanese-glossary.md`](docs/it-japanese-glossary.md) | 工作 | 双语 IT 日语术语表（10 大类） |
 
 ---
 
-## Step1 — 先能干活（PG 阶段）
+## 🚀 快速开始
 
-- 目标：进项目组不慌，**读懂式样书、写日报、跟任务**。
-- 起点：五十音 → IT 日语词汇（[术语表](docs/it-japanese-glossary.md) 第 1/2/6/9 类）→ 式样书实战阅读。
-- 配套：仓库 [`IT干活用背诵/`](IT干活用背诵) + [`式样书/学习用式样书——带翻译版本/`](式样书/学习用式样书——带翻译版本)。
-- 详细打卡计划见 [roadmap.md §Step1](docs/roadmap.md#step1--先能干活pg-阶段)。
-
-## Step2 — 能沟通（SE / PM 阶段）
-
-- 目标：敬语得体，**独立向客户汇报、组织碰头会、写商务邮件**。
-- 配套：仓库 [`场面话_敬语_自谦语/`](场面话_敬语_自谦语) + [`各类Email邮件/`](各类Email邮件) + 术语表第 8/10 类。
-- 详细打卡计划见 [roadmap.md §Step2](docs/roadmap.md#step2--能沟通se--pm-阶段)。
-
-## Step3 — 能发展（赴日 / 深造）
-
-- 目标：**N2 应试过关 + 大学院 IT 专业考试**。
-- 配套：仓库 [`日本研究生考试/`](日本研究生考试) + [`我的简历模板/`](我的简历模板) + [`日语也有近义词/`](日语也有近义词)。
-- 详细打卡计划见 [roadmap.md §Step3](docs/roadmap.md#step3--能发展赴日--深造)。
+1. 读 [前言](docs/book/00-preface.md) 做 5 分钟学习分诊。
+2. 按目标选主线：求职 → [第 2 章](docs/book/02-job.md)，求学 → [第 3 章](docs/book/03-study.md)，生活 → [第 4 章](docs/book/04-life.md)。
+3. 考试贯穿始终 → [第 1 章](docs/book/01-exam.md)。
+4. 每天 30–60 分钟，用 [路线图](docs/book/05-roadmap.md) 打卡。
 
 ---
 
-## 新增：双语 IT 日语术语表
-
-程序员在对日项目里最高频的日语，已整理成可检索的 [`docs/it-japanese-glossary.md`](docs/it-japanese-glossary.md)，覆盖：
-
-1. 开发流程・工程　2. 设计・式样书　3. 测试　4. 环境　5. 会议・商务沟通
-6. 代码・编程　7. 数据库　8. 邮件・敬语　9. 日报・进度　10. 高频动词・短语
-
-每条含 **日本語 / 读音 / 中文 / 场景备注**，看式样书、写日报、开会前翻一翻即可上手。
-
----
-
-## 贡献指南
+## 🤝 贡献指南
 
 欢迎一起渡人渡己：
-
-- 补充术语：在 [`docs/it-japanese-glossary.md`](docs/it-japanese-glossary.md) 对应分类下按表格格式追加。
-- 补充路线：在 [`docs/roadmap.md`](docs/roadmap.md) 对应阶段补充资源或打卡项。
-- 提交式样书样本、邮件模板、简历模板等实务资料到对应目录。
-- 提 Issue / PR 前请先确认不含有敏感个人信息（账号、密码等）。
+- 补充术语：在 [`docs/it-japanese-glossary.md`](docs/it-japanese-glossary.md) 对应分类追加（日本語 / 读音 / 中文 / 场景）。
+- 补充章节：在 [`docs/book/`](docs/book) 对应章节增补资源或打卡项。
+- 提交式样书样本、邮件模板、简历模板等实务资料到对应素材目录。
+- 提 Issue / PR 前请确认不含有敏感个人信息（账号、密码等）。
 
 ---
 
-## 链接
+## 🔗 链接
 
 - **GitHub**：https://github.com/clawgeek/japanese_study_for_programmer
 - 中国地区若访问不便，可使用 GitHub 镜像或自行导入 Gitee。
 
 > 本仓库为学习资料合集，部分文档源自真实项目脱敏样本，仅供学习交流，请勿用于商业用途。
+> 考试报名、考点、费用、录取与签证规则以**官方当期公告**为准；本仓库不提供保过、代报名、泄题等违规服务。
