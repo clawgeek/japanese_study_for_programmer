@@ -6,13 +6,13 @@
 
 **Chinese Programmer's Japanese Book**
 
-[![GitHub stars](https://img.shields.io/github/stars/ChinaOpenClaw/japanese_study_for_programmer?style=flat&logo=github)](https://github.com/ChinaOpenClaw/japanese_study_for_programmer/stargazers)
-[![GitHub last commit](https://img.shields.io/github/last-commit/ChinaOpenClaw/japanese_study_for_programmer?style=flat)](https://github.com/ChinaOpenClaw/japanese_study_for_programmer/commits/master)
-[![GitHub repo size](https://img.shields.io/github/repo-size/ChinaOpenClaw/japanese_study_for_programmer?style=flat)](https://github.com/ChinaOpenClaw/japanese_study_for_programmer)
+[![GitHub stars](https://img.shields.io/github/stars/clawgeek/japanese_study_for_programmer?style=flat&logo=github)](https://github.com/clawgeek/japanese_study_for_programmer/stargazers)
+[![GitHub last commit](https://img.shields.io/github/last-commit/clawgeek/japanese_study_for_programmer?style=flat)](https://github.com/clawgeek/japanese_study_for_programmer/commits/master)
+[![GitHub repo size](https://img.shields.io/github/repo-size/clawgeek/japanese_study_for_programmer?style=flat)](https://github.com/clawgeek/japanese_study_for_programmer)
 
 看懂式样书 · 写好日报 · 开好碰头会 —— 渡人渡己
 
-[GitHub 主页](https://github.com/ChinaOpenClaw/japanese_study_for_programmer) · [学习路线图](docs/roadmap.md) · [IT 日语术语表](docs/it-japanese-glossary.md)
+[GitHub 主页](https://github.com/clawgeek/japanese_study_for_programmer) · [学习路线图](docs/roadmap.md) · [IT 日语术语表](docs/it-japanese-glossary.md)
 
 </div>
 
@@ -104,7 +104,7 @@
 
 ## 链接
 
-- **GitHub**：https://github.com/ChinaOpenClaw/japanese_study_for_programmer
+- **GitHub**：https://github.com/clawgeek/japanese_study_for_programmer
 - 中国地区若访问不便，可使用 GitHub 镜像或自行导入 Gitee。
 
 > 本仓库为学习资料合集，部分文档源自真实项目脱敏样本，仅供学习交流，请勿用于商业用途。
