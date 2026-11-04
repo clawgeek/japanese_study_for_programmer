@@ -1,0 +1,6 @@
+# Pipeline 中间产物（docx 生成流水线）
+output/
+
+# Python 缓存
+__pycache__/
+*.pyc
